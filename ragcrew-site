@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RagCrew — Custom AI Chatbots & AI Agents</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --primary: #6366f1;
+      --accent: #06b6d4;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 28px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 1.4rem; font-weight: 700; }
+    .brand img { width: 42px; height: 42px; border-radius: 8px; }
+    .btn {
+      display: inline-block; padding: 12px 24px; border-radius: 8px; font-weight: 600;
+      text-decoration: none; color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+    }
+    .hero { text-align: center; padding: 80px 0 60px; }
+    .hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.15; margin-bottom: 20px; }
+    .hero span { background: linear-gradient(90deg, var(--primary), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { color: var(--muted); max-width: 620px; margin: 0 auto 32px; font-size: 1.1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; padding: 40px 0; }
+    .card { background: var(--surface); padding: 28px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08); }
+    .card h3 { margin-bottom: 10px; color: var(--accent); }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    footer { text-align: center; padding: 50px 0 30px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.08); margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="logo.png" alt="RagCrew Logo" onerror="this.style.display='none'" />
+        RagCrew
+      </div>
+      <a href="mailto:hello@ragcrew.in" class="btn">Contact Us</a>
+    </header>
+
+    <section class="hero">
+      <h1>Intelligent <span>AI Chatbots &amp; Agents</span> Built for Your Business</h1>
+      <p>We design, train, and deploy custom RAG-powered knowledge assistants and autonomous AI agents that automate support, sales, and internal workflows.</p>
+      <a href="mailto:hello@ragcrew.in?subject=AI%20Project%20Inquiry" class="btn">Book a Free Consultation</a>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>RAG Knowledge Chatbots</h3>
+        <p>Connect your docs, PDFs, and website data so customers get instant, accurate, hallucination-free answers 24/7.</p>
+      </div>
+      <div class="card">
+        <h3>Autonomous AI Agents</h3>
+        <p>Multi-step agents that integrate with your CRM, WhatsApp, email, and APIs to execute tasks end-to-end.</p>
+      </div>
+      <div class="card">
+        <h3>Custom AI Integrations</h3>
+        <p>Tailored LLM pipelines, voice bots, and internal copilots engineered for speed, privacy, and scale.</p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 RagCrew (ragcrew.in) &bull; AI Chatbots &amp; Autonomous Agents
+    </footer>
+  </div>
+</body>
+</html>
